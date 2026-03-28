@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="AdvancedStudentEngine/AdvancedStudentEngine.vcxproj" Id="bacfb092-94b8-4f94-993d-c16407fd29ac" />
+</Solution>
